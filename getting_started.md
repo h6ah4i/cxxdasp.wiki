@@ -21,7 +21,7 @@ cd build
 cmake ..
 # ex.) or cmake -DCXXDASP_CONFIG_USE_FFT_BACKEND_PFFFT=OFF ..
 # ex.) or modify cxxdasp_config.cmake and cmake ..
-make -j8
+make
 ```
 
 ---
