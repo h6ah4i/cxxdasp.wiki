@@ -28,7 +28,7 @@ fftobj.execute();
 ```
 
 
-## ex.) Forward FFT using PFFFT library backend
+### ex.) Backward FFT using PFFFT library backend
 
 ```C++
 #include <cxxdasp/fft/fft.hpp>
