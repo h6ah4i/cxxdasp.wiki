@@ -98,14 +98,19 @@ These FFT backend libraries are not supported.
 - FFTS
 - NE10
 
-## Restrictions
-
-- Building for iOS is not supported. (pull request is welcome)
-- Building for Windows on ARM processor is not supported. (pull request is welcome)
-
+---
 
 Android Studio
 ---
 
 Check the following demo project;
 https://github.com/h6ah4i/NdkCxxdaspSkeltonApp
+
+---
+
+Restrictions
+---
+
+- Building for iOS is not supported. (pull request is welcome)
+- Building for Windows on ARM processor is not supported. (pull request is welcome)
+
