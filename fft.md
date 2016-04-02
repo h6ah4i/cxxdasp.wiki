@@ -6,8 +6,8 @@ FFT (cxxdasp::fft::*)
 ### ex.) Forward FFT using PFFFT library backend
 
 ```C++
+#include <cxxporthelper/aligned_memory.hpp>
 #include <cxxdasp/fft/fft.hpp>
-#include <cxxdasp/memory/aligned_memory.hpp>
 using namespace cxxdasp;
 
 // typedefs
@@ -15,8 +15,8 @@ typedef std::complex<float> fft_input_t;
 typedef std::complex<float> fft_output_t;
 
 // input & output buffer (requires proper memory alignment)
-memory::aligned_memory<fft_input_t> in_data(N);
-memory::aligned_memory<fft_output_t> out_data(N);
+cxxporthelper::aligned_memory<fft_input_t> in_data(N);
+cxxporthelper::aligned_memory<fft_output_t> out_data(N);
 
 fft::fft<fft_input_t, fft_output_t, fft::backend::f::pffft::forward> fftobj;
 
@@ -31,8 +31,8 @@ fftobj.execute();
 ### ex.) Backward FFT using PFFFT library backend
 
 ```C++
+#include <cxxporthelper/aligned_memory.hpp>
 #include <cxxdasp/fft/fft.hpp>
-#include <cxxdasp/memory/aligned_memory.hpp>
 using namespace cxxdasp;
 
 // typedefs
@@ -40,8 +40,8 @@ typedef std::complex<float> fft_input_t;
 typedef std::complex<float> fft_output_t;
 
 // input & output buffer (requires proper memory alignment)
-memory::aligned_memory<fft_input_t> in_data(N);
-memory::aligned_memory<fft_output_t> out_data(N);
+cxxporthelper::aligned_memory<fft_input_t> in_data(N);
+cxxporthelper::aligned_memory<fft_output_t> out_data(N);
 
 fft::fft<fft_input_t, fft_output_t, fft::backend::f::pffft::backward> fftobj;
 
@@ -59,8 +59,8 @@ fftobj.execute();
 ### ex.) Real-to-Complex Forward FFT using PFFFT library backend
 
 ```C++
+#include <cxxporthelper/aligned_memory.hpp>
 #include <cxxdasp/fft/fft.hpp>
-#include <cxxdasp/memory/aligned_memory.hpp>
 #include "utils/utils.hpp"
 using namespace cxxdasp;
 
@@ -69,8 +69,8 @@ typedef float fft_input_t;
 typedef std::complex<float> fft_output_t;
 
 // input & output buffer (requires proper memory alignment)
-memory::aligned_memory<fft_input_t> in_data(N);
-memory::aligned_memory<fft_output_t> out_data(utils::forward_fft_real_num_outputs(N));  // size: (N/2) - 1
+cxxporthelper::aligned_memory<fft_input_t> in_data(N);
+cxxporthelper::aligned_memory<fft_output_t> out_data(utils::forward_fft_real_num_outputs(N));  // size: (N/2) - 1
 
 fft::fft<fft_input_t, fft_output_t, fft::backend::f::pffft::forward_real> fftobj;
 
@@ -85,8 +85,8 @@ fftobj.execute();
 ### ex.) Complex-to-Real Backward FFT using PFFFT library backend
 
 ```C++
+#include <cxxporthelper/aligned_memory.hpp>
 #include <cxxdasp/fft/fft.hpp>
-#include <cxxdasp/memory/aligned_memory.hpp>
 using namespace cxxdasp;
 
 // typedefs
@@ -94,8 +94,8 @@ typedef std::complex<float> fft_input_t;
 typedef float fft_output_t;
 
 // input & output buffer (requires proper memory alignment)
-memory::aligned_memory<fft_input_t> in_data(utils::forward_fft_real_num_outputs(N));  // size: (N/2) - 1
-memory::aligned_memory<fft_output_t> out_data(N);
+cxxporthelper::aligned_memory<fft_input_t> in_data(utils::forward_fft_real_num_outputs(N));  // size: (N/2) - 1
+cxxporthelper::aligned_memory<fft_output_t> out_data(N);
 
 fft::fft<fft_input_t, fft_output_t, fft::backend::f::pffft::backward_real> fftobj;
 
