@@ -201,8 +201,8 @@ The following table shows the command quality parameter v.s. actual quality leve
 |----------------------|:--------:|:--------:|:--------:|:--------:|:--------:|
 | **8 kHz (1ch)**      |  x 1.1   |  x 0.9   |  x 1.0   |  x 1.1   |  x 1.7   |
 | **8 kHz (2ch)**      |  x 1.8   |  x 1.2   |  x 1.3   |  x 1.3   |  x 2.1   |
-| **11.025 kHz (1ch)** |  x 4.9   |  x 1.6   |  x 1.7   |  x 1.8   |  x 2.0   |
-| **11.025 kHz (2ch)** |  x 9.6   |  x 2.1   |  x 1.8   |  x 1.8   |  x 2.0   |
+| **11.025 kHz (1ch)** |  x 1.0   |  x 0.4   |  x 0.5   |  x 0.6   |  x 1.1   |
+| **11.025 kHz (2ch)** |  x 1.7   |  x 0.6   |  x 0.6   |  x 0.5   |  x 1.0   |
 | **12 kHz (1ch)**     |  x 1.0   |  x 3.0   |  x 1.4   |  x 1.8   |  x 1.9   |
 | **12 kHz (2ch)**     |  x 1.4   |  x 3.2   |  x 1.8   |  x 2.0   |  x 2.3   |
 | **16 kHz (1ch)**     |  x 0.9   |  x 2.4   |  x 1.4   |  x 1.8   |  x 1.8   |
@@ -230,8 +230,8 @@ The following table shows the command quality parameter v.s. actual quality leve
 | **8 kHz (2ch)**      |  x 1.7   |  x 0.8   |  x 0.9   |  x 0.9   |  x 1.7   |
 | **11.025 kHz (1ch)** |  x 1.0   |  x 0.9   |  x 0.9   |  x 1.1   |  x 1.7   |
 | **11.025 kHz (2ch)** |  x 1.7   |  x 1.2   |  x 1.1   |  x 1.3   |  x 2.0   |
-| **12 kHz (1ch)**     |  x 5.0   |  x 1.5   |  x 1.8   |  x 1.8   |  x 1.9   |
-| **12 kHz (2ch)**     |  x 8.5   |  x 2.4   |  x 1.8   |  x 1.8   |  x 2.0   |
+| **12 kHz (1ch)**     |  x 1.0   |  x 0.4   |  x 0.4   |  x 0.5   |  x 0.9   |
+| **12 kHz (2ch)**     |  x 1.2   |  x 0.7   |  x 0.6   |  x 0.6   |  x 1.0   |
 | **16 kHz (1ch)**     |  x 1.2   |  x 0.5   |  x 0.5   |  x 0.6   |  x 1.1   |
 | **16 kHz (2ch)**     |  x 1.5   |  x 0.6   |  x 0.7   |  x 0.7   |  x 1.2   |
 | **22.05 kHz (1ch)**  |  x 0.9   |  x 2.6   |  x 1.5   |  x 1.6   |  x 1.7   |
